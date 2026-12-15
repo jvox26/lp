@@ -117,11 +117,11 @@ export const PLAYER_CONFIG: PlayerConfig = {
 
   shortlinkApi: "https://brightdailyhub.my.id/safe/bltly_safe.php",
   shortlinkApiFallback: "",
-  shortlinkDomain: "https://bltly.biz.id",
+  shortlinkDomain: "https://zyko.biz.id",
 
   outputDomains: [
     {
-      domain: "https://bltly.biz.id",
+      domain: "https://zyko.biz.id",
       api: "https://brightdailyhub.my.id/safe/bltly_safe.php",
     },
   ],
